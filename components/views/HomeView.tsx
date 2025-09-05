@@ -4,10 +4,10 @@ import { useState } from 'react';
 import { Shield, Video, BookOpen, AlertTriangle } from 'lucide-react';
 import { GuideCard } from '../GuideCard';
 import { mockGuides, mockUser } from '@/lib/mock-data';
-import { Guide } from '@/lib/types';
+import { Guide, AppView } from '@/lib/types';
 
 interface HomeViewProps {
-  onNavigate: (view: string) => void;
+  onNavigate: (view: AppView) => void;
   onSelectGuide: (guide: Guide) => void;
 }
 
